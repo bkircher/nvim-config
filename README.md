@@ -218,6 +218,9 @@ Defaults and keymaps
 | Command line | `<Up>`                   | Select the previous completion, or move through command history |
 | Command line | `<Down>`                 | Select the next completion, or move through command history     |
 
+Both live grep mappings search hidden files and directories. They exclude
+`.git/` and apply the rules in `.gitignore`.
+
 
 Spelling
 --------
