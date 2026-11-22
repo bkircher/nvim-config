@@ -204,6 +204,7 @@ Defaults and keymaps
 | Normal       | `<leader>fb`             | List buffers                                                    |
 | Normal       | `<leader>ff`             | Find files                                                      |
 | Normal       | `<leader>fg`             | Search text with live grep (requires `ripgrep`)                 |
+| Normal       | `<leader>fG`             | Start live grep with the word under the cursor                  |
 | Normal       | `<leader>fh`             | Search help tags                                                |
 | Normal       | `<leader>h`              | Clear search highlighting                                       |
 | Normal       | `<leader>j`              | Create a journal entry                                          |
