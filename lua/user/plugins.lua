@@ -17,6 +17,10 @@ vim.pack.add({
     src = "https://github.com/lewis6991/gitsigns.nvim",
     version = "a462f416e2ce4744531c6256252dee99a7d34a83",
   },
+  {
+    src = "https://github.com/linrongbin16/gitlinker.nvim",
+    version = "809a9a3b262f38cc2b9f606103e8c13b342be94b",
+  },
 })
 
 -- Built-in optional plugins
