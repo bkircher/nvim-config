@@ -2,7 +2,7 @@ vim.g.everforest_background = "soft"
 vim.g.everforest_transparent_background = 0
 vim.o.background = "dark"
 
-if not pcall(vim.cmd.colorscheme, "everforest") then
+if not pcall(vim.cmd.colorscheme, "onedark") then
   -- Use Neovim's default colorscheme if the plugin is unavailable
   vim.cmd([[
     try
