@@ -181,13 +181,13 @@ vim.api.nvim_create_autocmd("FileType", {
       range = true,
     })
     vim.keymap.set("n", "<leader>ct", "<Cmd>TableAlign<CR>", {
-      buffer = args.buf,
+      buf = args.buf,
       noremap = true,
       silent = true,
       desc = "Align Markdown table",
     })
     vim.keymap.set("x", "<leader>ct", ":TableAlign<CR>", {
-      buffer = args.buf,
+      buf = args.buf,
       noremap = true,
       silent = true,
       desc = "Align Markdown tables in selection",
