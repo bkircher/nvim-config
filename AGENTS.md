@@ -1,7 +1,7 @@
 AGENTS.md
 =========
 
-This configuration requires Neovim 0.12.0+.
+This configuration requires Neovim 0.13.0+.
 
  -  Neovim sources are available under `~/src/neovim` and may be consulted for
     implementation details.
