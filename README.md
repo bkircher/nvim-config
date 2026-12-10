@@ -191,10 +191,6 @@ Defaults and keymaps
 
 | Mode         | Mapping                  | Action                                                          |
 | ------------ | ------------------------ | --------------------------------------------------------------- |
-| Normal       | `<C-h>`                  | Move to the left window                                         |
-| Normal       | `<C-j>`                  | Move to the window below                                        |
-| Normal       | `<C-k>`                  | Move to the window above                                        |
-| Normal       | `<C-l>`                  | Move to the right window                                        |
 | Normal       | `Option-Left` (`<M-b>`)  | Move to the previous word                                       |
 | Normal       | `Option-Right` (`<M-f>`) | Move to the next word                                           |
 | Normal       | `<leader>b`              | Toggle the file tree                                            |
