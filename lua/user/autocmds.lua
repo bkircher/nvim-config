@@ -7,6 +7,16 @@ vim.filetype.add({
 
 local group = vim.api.nvim_create_augroup("user_autocmds", { clear = true })
 
+-- Pi writes its settings without a final newline.
+vim.api.nvim_create_autocmd({ "BufReadPost", "BufNewFile" }, {
+  group = group,
+  desc = "Preserve the final newline state of Pi settings",
+  pattern = vim.fn.expand("~/.pi/agent/settings.json"),
+  callback = function(args)
+    vim.bo[args.buf].fixendofline = false
+  end,
+})
+
 -- Highlight on yank
 vim.api.nvim_create_autocmd("TextYankPost", {
   group = group,
