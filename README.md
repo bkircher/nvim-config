@@ -50,6 +50,17 @@ Review the changes in the confirmation buffer. Use `:write` to apply them or
 Neovim. After an nvim-treesitter update, run `:TSUpdate` to update parsers if
 needed.
 
+### Syncing plugins
+
+After fetching and changes in the lock file use:
+
+~~~~
+:lua vim.pack.update(nil, { target = 'lockfile' })
+~~~~
+
+Review it, use `:w` to apply the pinned revisions, then restart Neovim to load
+them.
+
 ### Removing plugins
 
 Remove the plugin source from `lua/user/plugins.lua`, restart Neovim, and then
