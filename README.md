@@ -194,7 +194,7 @@ Defaults and keymaps
 --------------------
 
  -  The leader key is `\`; the local leader is `,`.
- -  The color scheme is Everforest (dark/hard) with a transparent background.
+ -  The color scheme is Everforest Dark Soft with an opaque background.
  -  Tree-sitter is used for highlighting, indentation, and folding in selected
     file types.
 
